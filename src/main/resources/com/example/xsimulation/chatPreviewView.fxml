@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane fx:id="chatPage" onMouseClicked="#goToChatPage" prefHeight="49.0" prefWidth="536.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.xsimulation.View.chatPreviewController">
+   <children>
+      <ImageView fx:id="userProfile" fitHeight="65.0" fitWidth="62.0" layoutY="-1.0" onMouseClicked="#goToUserProfile" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../IdeaProjects/X-Simulation/src/main/resources/Icons/male_user_96px.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="receiverUsername" layoutX="62.0" layoutY="20.0" onMouseClicked="#goToUserProfile" prefHeight="22.0" prefWidth="119.0" text="receiverUsername">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="newMessageIcon" fitHeight="36.0" fitWidth="26.0" layoutX="496.0" layoutY="18.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../IdeaProjects/X-Simulation/src/main/resources/Icons/new_480px.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

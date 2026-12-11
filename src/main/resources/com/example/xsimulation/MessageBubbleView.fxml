@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="60.0" prefWidth="480.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.xsimulation.View.MessageBubbleController">
+
+    <children>
+
+        <ImageView fitHeight="40.0" fitWidth="40.0" layoutX="5.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../Icons/male_user_96px.png" />
+            </image>
+        </ImageView>
+
+        <Label fx:id="usernameLabel" layoutX="55.0" layoutY="5.0" style="-fx-font-weight:bold;" text="Username" />
+
+        <Label fx:id="textLabel" layoutX="55.0" layoutY="25.0" prefWidth="410.0" text="Message" wrapText="true" />
+      <Label fx:id="sendTimeLabel" layoutX="422.0" layoutY="34.0" prefHeight="22.0" prefWidth="54.0" text="time" />
+
+    </children>
+
+</AnchorPane>

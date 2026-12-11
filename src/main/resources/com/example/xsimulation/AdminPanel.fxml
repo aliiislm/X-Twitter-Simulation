@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="565.0" prefWidth="536.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.xsimulation.View.AdminPanelController">
+   <children>
+      <VBox fx:id="adminPanelVbox" alignment="CENTER" layoutX="26.0" layoutY="80.0" prefHeight="458.0" prefWidth="484.0" spacing="40.0" style="-fx-border-radius: 20; -fx-border-color: #b7b2b2;">
+         <children>
+            <Button fx:id="popularPostsButton" mnemonicParsing="false" onMouseClicked="#showPopularPosts" prefHeight="48.0" prefWidth="363.0" style="-fx-background-color: #107fcf; -fx-background-radius: 10;" text="Popular Posts" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Button>
+            <Button fx:id="popularHashtagsButton" mnemonicParsing="false" onMouseClicked="#showPopularHashtags" prefHeight="51.0" prefWidth="362.0" style="-fx-background-color: #b422e4; -fx-background-radius: 10;" text="Popular Hashtags" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Button>
+            <Button fx:id="postsListButton" mnemonicParsing="false" onMouseClicked="#showPosts" prefHeight="48.0" prefWidth="363.0" style="-fx-background-color: #15e734; -fx-background-radius: 10;" text="Posts List" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Button>
+            <Button fx:id="usersListButton" mnemonicParsing="false" onMouseClicked="#showUsers" prefHeight="48.0" prefWidth="363.0" style="-fx-background-color: darkgray; -fx-background-radius: 10;" text="Users List" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Button>
+            <Button fx:id="reportsListButton" mnemonicParsing="false" onMouseClicked="#showReports" prefHeight="48.0" prefWidth="363.0" style="-fx-background-color: #ff3939; -fx-background-radius: 10;" text="Reports" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <Label fx:id="adminPanelLabel" alignment="CENTER" layoutY="49.0" prefHeight="22.0" prefWidth="254.0" style="-fx-background-radius: 10;" text="Admin Panel">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="46.0" fitWidth="62.0" layoutX="42.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Icons/x_500px.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="logoutButton" layoutX="435.0" layoutY="33.0" mnemonicParsing="false" onMouseClicked="#goToLoginPage" style="-fx-background-color: red;" text="Logout" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

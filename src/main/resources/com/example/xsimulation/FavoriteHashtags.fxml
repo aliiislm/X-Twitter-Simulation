@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="548.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.xsimulation.View.ChooseFavoriteHashtagsController">
+   <children>
+      <VBox alignment="CENTER" layoutX="63.0" layoutY="50.0" prefHeight="328.0" prefWidth="422.0" spacing="30.0" style="-fx-border-color: gray; -fx-border-radius: 20;">
+         <children>
+            <GridPane hgap="20.0" prefHeight="112.0" prefWidth="372.0" vgap="10.0">
+              <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <Button fx:id="newsButton" mnemonicParsing="false" onMouseClicked="#addOrRemoveNews" prefHeight="42.0" prefWidth="109.0" style="-fx-background-color: #bcbbbb; -fx-background-radius: 20;" text="#News">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="sportsButton" layoutX="10.0" layoutY="14.0" mnemonicParsing="false" onMouseClicked="#addOrRemoveSports" prefHeight="42.0" prefWidth="109.0" style="-fx-background-color: #bcbbbb; -fx-background-radius: 20;" text="#Sports" GridPane.columnIndex="1">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="educationButton" layoutX="10.0" layoutY="14.0" mnemonicParsing="false" onMouseClicked="#addOrRemoveEducation" prefHeight="42.0" prefWidth="109.0" style="-fx-background-color: #bcbbbb; -fx-background-radius: 20;" text="#Education" GridPane.columnIndex="2">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="gamingButton" layoutX="10.0" layoutY="14.0" mnemonicParsing="false" onMouseClicked="#addOrRemoveGaming" prefHeight="42.0" prefWidth="109.0" style="-fx-background-color: #bcbbbb; -fx-background-radius: 20;" text="#Gaming" GridPane.rowIndex="1">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="artButton" layoutX="10.0" layoutY="14.0" mnemonicParsing="false" onMouseClicked="#addOrRemoveArt" prefHeight="42.0" prefWidth="109.0" style="-fx-background-color: #bcbbbb; -fx-background-radius: 20;" text="#Art" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="technologuButton" layoutX="10.0" layoutY="14.0" mnemonicParsing="false" onMouseClicked="#addOrRemoveTechnology" prefHeight="42.0" prefWidth="109.0" style="-fx-background-color: #bcbbbb; -fx-background-radius: 20;" text="#Technology" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Button>
+               </children>
+            </GridPane>
+            <Button fx:id="confirmButton" mnemonicParsing="false" onMouseClicked="#addToFavoriteHashtags" prefHeight="45.0" prefWidth="255.0" style="-fx-background-color: #1795d9; -fx-background-radius: 20;" text="Confirm" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Button>
+            <Label alignment="CENTER" prefHeight="22.0" prefWidth="202.0" text="Max 4 | Click To Remove" textFill="#635f5f">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+         </children>
+         <padding>
+            <Insets left="20.0" right="20.0" />
+         </padding>
+      </VBox>
+      <Label layoutX="67.0" layoutY="14.0" prefHeight="27.0" prefWidth="413.0" text="Choose Your Favorite Hashtags:">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="39.0" fitWidth="43.0" layoutX="8.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Icons/x_500px.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

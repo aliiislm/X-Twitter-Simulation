@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="414.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.xsimulation.View.chatPageController">
+   <children>
+      <ScrollPane fx:id="chatsScrollPane" hbarPolicy="NEVER" layoutX="5.0" layoutY="5.0" prefHeight="404.0" prefWidth="590.0">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="1211.0" prefWidth="576.0">
+               <children>
+                  <Label layoutX="43.0" layoutY="3.0" prefHeight="34.0" prefWidth="139.0" text="Direct Messages">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="29.0" fitWidth="21.0" layoutX="14.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../../../IdeaProjects/X-Simulation/src/main/resources/Icons/chat_500px.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="backToHomeButton" layoutX="520.0" layoutY="4.0" mnemonicParsing="false" onMouseClicked="#goToHome" style="-fx-background-color: #7ae2ea; -fx-background-radius: 20;" text="Back">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Button>
+                  <ImageView fx:id="startChat" fitHeight="33.0" fitWidth="43.0" layoutX="529.0" layoutY="354.0" onMouseClicked="#goToUsersList" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../Icons/pencil_480px.png" />
+                     </image>
+                  </ImageView>
+                  <VBox fx:id="chatsVBox" layoutX="2.0" layoutY="40.0" prefHeight="308.0" prefWidth="567.0" />
+               </children>
+            </AnchorPane>
+        </content>
+      </ScrollPane>
+   </children>
+</AnchorPane>
