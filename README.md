@@ -1,106 +1,123 @@
-# X (Twitter) Simulation
+<div align="center">
 
-A desktop social media application inspired by X (formerly Twitter), developed using Java and JavaFX as an individual project for the Advanced Programming course.
+# 𝕏 Simulation
 
-The application recreates the core functionality of a social networking platform, allowing users to publish content, interact with other users, communicate through direct messages, and manage their profiles.
+**A desktop social media app inspired by X (Twitter), built with Java and JavaFX.**
 
-## Features
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-4285F4?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MVC](https://img.shields.io/badge/Architecture-MVC-111111?style=for-the-badge)
 
-### User Management
-- User registration and login.
-- Personal user profiles.
-- Following and unfollowing other users.
+Individual project for the Advanced Programming course
 
-### Posts and Interactions
-- Create, edit, and delete posts.
-- Like and unlike posts.
-- Comment and reply to posts.
-- Repost (retweet) functionality.
-- Image and video attachments.
+</div>
 
-### Social Features
-- Home timeline and posts feed.
-- Search for users and posts.
-- Notifications.
-- Direct messaging between users.
+---
 
-## Technologies Used
+## 📖 About
+
+X Simulation recreates the core of a social networking platform: users publish content, interact with each other, exchange direct messages and manage their profiles, all through a client-server desktop application.
+
+---
+
+## ✨ Features
+
+### 👤 User Management
+- Registration and login
+- Personal profiles
+- Follow and unfollow users
+
+### 📝 Posts and Interactions
+- Create, edit and delete posts
+- Like and unlike
+- Comment and reply
+- Repost (retweet)
+- Image and video attachments
+
+### 🌐 Social
+- Home timeline and posts feed
+- Search for users and posts
+- Notifications
+- Direct messaging
+
+---
+
+## 🛠️ Technologies
 
 | Technology | Purpose |
 |---|---|
-| Java | Core application development |
-| JavaFX | Graphical user interface |
-| FXML | UI layout and component structure |
-| MySQL | Persistent data storage |
-| Java Collections | Data management |
-| Java Sockets | Client-server communication |
-| Multithreading | Concurrent application operations |
+| **Java** | Core application development |
+| **JavaFX** | Graphical user interface |
+| **FXML** | UI layout and components |
+| **MySQL** | Persistent data storage |
+| **Java Collections** | Data management |
+| **Java Sockets** | Client-server communication |
+| **Multithreading** | Concurrent operations |
 
-## Architecture
+---
 
-The application follows the **Model-View-Controller (MVC)** architectural pattern to separate application responsibilities and improve code organization.
+## 🏗️ Architecture
 
-- **Model:** Handles application data and interactions with the underlying data layer.
-- **View:** Defines the graphical interface using JavaFX and FXML.
-- **Controller:** Manages user interactions and coordinates communication between the view and model.
+The app follows **MVC** to keep responsibilities separate.
 
-## Client-Server Communication
+| Layer | Responsibility |
+|---|---|
+| **Model** | Application data and access to the data layer |
+| **View** | JavaFX and FXML interface |
+| **Controller** | Handles user actions and connects the view with the model |
 
-The application implements socket-based communication between the client and server.
+### 🔌 Client-Server
 
-Multithreading is used to support concurrent operations and handle communication without blocking the application's main interface.
+Client and server communicate over sockets. Multithreading handles concurrent operations without blocking the interface.
 
-## Database
+### 🗄️ Database
 
-MySQL is used for persistent data storage.
+MySQL stores user accounts, posts, interactions and messages. Media attachments are stored as file paths in the database.
 
-The database manages application information, including user accounts, posts, interactions, and messaging data. Media attachments are handled using file paths stored in the database.
+---
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
-- Java Development Kit (JDK)
+- JDK
 - JavaFX SDK
 - MySQL Server
 - IntelliJ IDEA
 
-### Installation and Setup
+### Setup
 
-1. Clone the repository:
+1. Clone the repository
 
    ```bash
    git clone https://github.com/aliiislm/X-Simulation.git
    ```
 
-2. Open the project in IntelliJ IDEA.
+2. Open the project in IntelliJ IDEA and configure the JavaFX SDK.
+3. Create the MySQL database and set your connection settings.
+4. Start the server.
+5. Run the application from its main class.
 
-3. Configure the JavaFX SDK and project dependencies.
-
-4. Set up your MySQL server and create the required database.
-
-5. Configure the database connection settings according to your local MySQL configuration.
-
-6. Ensure the server component is configured and running.
-
-7. Run the application from its main class.
-
-*Note: Database credentials, connection settings, and server configuration may need to be adjusted for your local environment.*
-
-## Project Background
-
-This project was developed individually as part of the Advanced Programming course.
-
-The main objective was to gain practical experience in Java desktop application development while implementing a social networking platform with client-server communication, database integration, and concurrent operations.
-
-It provided hands-on experience with JavaFX, MVC architecture, socket programming, multithreading, and relational database management.
-
-## Author
-
-**Ali Salimi**
-
-- GitHub: [@aliiislm](https://github.com/aliiislm)
+> Database credentials and server settings may need to be adjusted for your local environment.
 
 ---
 
-*This project is an educational simulation inspired by X (formerly Twitter). It is not affiliated with or endorsed by X Corp.*
+## 🎯 Project Goal
+
+Practical experience with JavaFX, MVC, socket programming, multithreading and relational databases, applied to a real social networking platform.
+
+---
+
+## 👤 Author
+
+**Ali Salimi**
+GitHub: [@aliiislm](https://github.com/aliiislm)
+
+---
+
+<div align="center">
+
+*An educational project inspired by X (formerly Twitter). Not affiliated with or endorsed by X Corp.*
+
+</div>
